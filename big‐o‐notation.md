@@ -9,6 +9,7 @@ categories:
   - computer-science
 authors:
   - gelzinn
+  - luannzin
 ---
 
 # What is Big-O Notation?
