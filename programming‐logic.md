@@ -1,6 +1,6 @@
 ---
 title: Understanding the Programming Logic
-description: Understanding the Fundamentals of Programming Logic
+description: What is Programming Logic?
 thumbnail: https://www.techslang.com/wp-content/uploads/2021/10/33861.jpg
 date: 2023-12-29T13:26:23.000Z
 categories:
