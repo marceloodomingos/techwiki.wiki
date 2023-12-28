@@ -1,4 +1,3 @@
-ﾠ
 <div align="center">
 
 Want to contribute to TechWiki?
