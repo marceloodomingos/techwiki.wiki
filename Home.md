@@ -40,15 +40,17 @@ Whether you're a seasoned developer, a tech-savvy individual, or just someone ea
 
 - 🌍 **Spread the Word:** Help us grow. Share TechWiki with your tech-savvy friends and community.
 
-# ﾠ
+<br>
+
+---
 
 <div align="center">
 
 <br>
 
-TechWiki is not just a resource; it's a tech adventure waiting for you! Let's explore, learn, and innovate together.
+TechWiki is not just a resource. It's a tech adventure waiting for you!
 
-### Welcome to the future! 🚀✨
+**Let's explore, learn, and innovate together. 🚀✨**
 
 <br>
 
