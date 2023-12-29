@@ -2,7 +2,7 @@
 title: "ReactJS Basics DOM vs Virtual DOM"
 description: "Understand DOM vs Virtual DOM and master state management."
 thumbnail: "https://robertmarshall.dev/static/d71528d312b579dd0449078f8a8f56ab/b5380/reactjs-1.png"
-date: "2023-12-27T21:34:27.000Z"
+date: "2023-12-28T23:36:27.000Z"
 categories:
   - language
   - programming
