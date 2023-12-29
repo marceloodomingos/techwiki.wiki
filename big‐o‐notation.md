@@ -1,8 +1,8 @@
 ---
-title: Why use Big-O Notation?
-description: What is Big-O Notation and how to calculate it?
-thumbnail: https://i.ytimg.com/vi/Q_1M2JaijjQ/maxresdefault.jpg
-date: 2023-12-27T10:54:47.000Z
+title: "Why use Big-O Notation?"
+description: "What is Big-O Notation and how to calculate it?"
+thumbnail: "https://i.ytimg.com/vi/Q_1M2JaijjQ/maxresdefault.jpg"
+date: "2023-12-27T10:54:47.000Z"
 categories:
   - algorithm
   - science
