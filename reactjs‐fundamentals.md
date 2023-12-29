@@ -20,6 +20,8 @@ Embarking on the journey of learning ReactJS may initially feel like entering a 
 
 The Document Object Model (DOM) represents the HTML structure of a page in a tree-like form. Understanding this basic concept is crucial. However, React introduces a game-changer called the Virtual DOM. It creates two copies of the real DOM: the "updated" and the "initial."
 
+![ReactJS DOM](https://media.licdn.com/dms/image/D4D12AQG6_Ve7J_70QA/article-inline_image-shrink_1500_2232/0/1698665515642?e=1709164800&v=beta&t=tZPs8BWr3AglsRYCuKQBQlNHnJQn9noJmj5dBTSWp24)
+
 ### How React Manages Interface Updates:
 
 1. The Virtual DOM "initial" is modified first.
@@ -29,7 +31,7 @@ The Document Object Model (DOM) represents the HTML structure of a page in a tre
 
 This concept is fundamental for comprehending how React efficiently manages interface updates.
 
-![ReactJS Interface Updates](insert-image-link-here)
+![ReactJS Interface Updates](https://media.licdn.com/dms/image/D4D12AQHDZ7ZL1cWfxw/article-inline_image-shrink_1000_1488/0/1698665497431?e=1709164800&v=beta&t=sAZo6Qj60JuP7papAEbcQl5_bgo4AC6BL0LcyCQF_Dk)
 
 ## 2. Understanding State
 
