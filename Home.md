@@ -40,7 +40,7 @@ Whether you're a seasoned developer, a tech-savvy individual, or just someone ea
 
 - 🌍 **Spread the Word:** Help us grow. Share TechWiki with your tech-savvy friends and community.
 
----
+# ﾠ
 
 <div align="center">
 
