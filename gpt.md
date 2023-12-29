@@ -2,7 +2,7 @@
 title: "GPT"
 description: "Unveiling the Power of GPT."
 thumbnail: "https://d1lss44hh2trtw.cloudfront.net/assets/article/2023/02/01/openai-launches-chatgpt-plus-subscription-with-numerous-benefits_feature.jpg"
-date: "2023-12-28T23:36:27.000Z"
+date: "2023-12-27T21:34:27.000Z"
 categories:
   - algorithm
 authors:
