@@ -2,7 +2,7 @@
 title: "Edge Computing: Unleashing the Power of the Edge"
 description: "Exploring the Concepts and Impact of Edge Computing in the Modern Technological Landscape."
 thumbnail: "https://miro.medium.com/v2/resize:fit:1400/1*1794jBrMEaGvv_Av3qlkxQ.png"
-date: "2023-12-31T16:33:25.000Z"
+date: "2023-12-31T18:33:25.000Z"
 categories:
   - technology
   - edge-computing
