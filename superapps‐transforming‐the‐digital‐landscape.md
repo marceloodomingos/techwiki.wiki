@@ -1,7 +1,7 @@
 ---
 title: "Superapps: Transforming the Digital Landscape"
 description: "Exploring the Concepts and Impact of Superapps in the Modern Digital Ecosystem."
-thumbnail: "https://www.edb.gov.sg/content/dam/edb-en/insights/headquarters/rise-of-the-asean-super-apps/masthead-d-1920x815.jpg"
+thumbnail: "https://miro.medium.com/v2/resize:fit:1400/1*-A4TwcdeG9QNe5--E-H3Hg.jpeg"
 date: "2024-01-01T07:00:00.000Z"
 categories:
   - technology
