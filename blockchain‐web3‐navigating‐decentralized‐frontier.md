@@ -1,7 +1,7 @@
 ---
 title: "Blockchain and Web3"
 description: "Navigating the Decentralized Frontier: Exploring the Convergence of Blockchain and Web3."
-thumbnail: "https://images7.alphacoders.com/123/1239289.jpg"
+thumbnail: "https://portaldobitcoin.uol.com.br/wp-content/uploads/2017/06/blockchain-info-logo-large.png"
 date: "2023-12-31T01:25:04.000Z"
 categories:
   - technology
