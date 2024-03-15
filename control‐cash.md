@@ -12,3 +12,5 @@ authors:
 # Control your money
 
 Access the [control-cash](https://control-cash.vercel.app) web site.
+
+> NOW!
